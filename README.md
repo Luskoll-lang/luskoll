@@ -6,3 +6,162 @@
 # Luskoll
 Luskoll is a fast and lightweight programming language designed for web development, terminal applications, and mathematics.
 
+
+## Examples
+
+<details>
+<summary>Hello World</summary>
+
+```luskoll
+luskoll
+
+pro_
+
+show _[Hello World]_
+
+endr
+```
+
+</details>
+
+<details>
+<summary>Multiple Messages</summary>
+
+```luskoll
+luskoll
+
+pro_
+
+show _[Welcome to Luskoll]_
+show _[Fast and lightweight]_
+show _[Let's start coding]_
+
+endr
+```
+
+</details>
+
+<details>
+<summary>Addition</summary>
+
+```luskoll
+luskoll
+
+pro_
+
+luskshow 5+5
+
+endr
+```
+
+</details>
+
+<details>
+<summary>Subtraction</summary>
+
+```luskoll
+luskoll
+
+pro_
+
+luskshow 100-25
+
+endr
+```
+
+</details>
+
+<details>
+<summary>Multiplication</summary>
+
+```luskoll
+luskoll
+
+pro_
+
+luskshow 12*12
+
+endr
+```
+
+</details>
+
+<details>
+<summary>Division</summary>
+
+```luskoll
+luskoll
+
+pro_
+
+luskshow 100/4
+
+endr
+```
+
+</details>
+
+<details>
+<summary>Large Calculations</summary>
+
+```luskoll
+luskoll
+
+pro_
+
+luskshow 289723982798797-2323424324+234234234
+
+endr
+```
+
+</details>
+
+<details>
+<summary>Centered Heading</summary>
+
+```luskoll
+hed_1_mid
+```
+
+</details>
+
+<details>
+<summary>Left Heading</summary>
+
+```luskoll
+hed_1_left
+```
+
+</details>
+
+<details>
+<summary>Right Heading</summary>
+
+```luskoll
+hed_1_right
+```
+
+</details>
+
+<details>
+<summary>Complete Program</summary>
+
+```luskoll
+luskoll
+
+pro_
+
+show _[Welcome to Luskoll]_
+
+luskshow 5+5
+luskshow 20*5
+luskshow 100/4
+
+show _[Program finished]_
+
+endr
+```
+
+</details>
+
+
