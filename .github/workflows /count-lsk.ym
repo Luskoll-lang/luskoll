@@ -1,8 +1,6 @@
-name: Count .lsk files
+name: Count .lsk files on 【entity-GitHub¦canonical_name=GitHub】
 
 on:
-  push:
-    branches: [main]
   schedule:
     - cron: '0 0 * * *'
   workflow_dispatch:
@@ -11,22 +9,17 @@ jobs:
   count:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          repository: LiamProsser77/gronnfalk
-          path: gronnfalk
-
-      - uses: actions/checkout@v4
-        with:
-          repository: LiamProsser77/calc
-          path: calc
-
-      - name: Count .lsk files
+      - name: Search all of 【entity-GitHub¦canonical_name=GitHub】 for .lsk
         run: |
-          COUNT=$(find gronnfalk calc -name "*.lsk" | wc -l)
+          RESPONSE=$(curl -s -H "Authorization: Bearer ${{ secrets.GIST_TOKEN }}" \
+            -H "Accept: application/vnd.【entity-github¦canonical_name=GitHub】+json" \
+            "https://api.github.com/search/code?q=extension:lsk+in:file&per_page=1")
+          echo "$RESPONSE"
+          COUNT=$(echo "$RESPONSE" | jq -r .total_count)
+          # If 【entity-GitHub¦canonical_name=GitHub】 returns null / error, don't overwrite with 0
+          if [ "$COUNT" = "null" ] || [ -z "$COUNT" ]; then COUNT="0"; fi
           echo "COUNT=$COUNT"
-          find gronnfalk calc -name "*.lsk"
-          echo "{\"schemaVersion\":1,\"label\":\".lsk files on GitHub\",\"message\":\"$COUNT\",\"color\":\"blue\"}" > lsk-count.json
+          echo "{\"schemaVersion\":1,\"label\":\".lsk files on 【entity-GitHub¦canonical_name=GitHub】\",\"message\":\"$COUNT\",\"color\":\"blue\"}" > lsk-count.json
 
       - name: Upload to Gist
         uses: andymckay/gist-action@master
