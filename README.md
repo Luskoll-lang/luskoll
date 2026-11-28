@@ -184,4 +184,18 @@ I was randomly thinking of names for my programming language when Luskoll came t
 After choosing the name, I researched it and discovered that **Luskoll is Swedish for a lice check** (checking someone's hair for head lice). I thought that was an interesting discovery, so the name stuck!
 
 
+### The .lsk File Extension
+
+Luskoll uses `.lsk` as its file extension. All Luskoll programs are saved as `.lsk` files, making them easy to recognize and distinguish from files written in other programming languages.
+
+Example:
+
+```text
+hello.lsk
+calculator.lsk
+website.lsk
+```
+
+
+
 
