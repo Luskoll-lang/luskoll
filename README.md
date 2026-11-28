@@ -165,3 +165,23 @@ endr
 </details>
 
 
+## What is Luskoll?
+
+Luskoll is an easy-to-learn, fast and lightweight programming language designed for web development, terminal applications and mathematics. It aims to make programming simple while still being useful for building different kinds of projects.
+
+### What is Luskoll great for?
+
+- **Web Development** – Building websites and web applications.
+- **Mathematics** – Performing calculations and working with mathematical expressions.
+- **Terminal Applications** – Creating programs that run in the terminal.
+- **Lightweight Programming** – Writing programs without unnecessary complexity.
+- **Learning Programming** – A simple syntax that makes it easier for beginners to get started.
+
+### Where did the name come from?
+
+I was randomly thinking of names for my programming language when Luskoll came to mind. I liked how it sounded, so I decided to use it.
+
+After choosing the name, I researched it and discovered that **Luskoll is Swedish for a lice check** (checking someone's hair for head lice). I thought that was an interesting discovery, so the name stuck!
+
+
+
