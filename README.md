@@ -195,6 +195,9 @@ hello.lsk
 calculator.lsk
 website.lsk
 ```
+### Who created the logo?
+
+The Luskoll logo was fully hand drawn by Liam Prosser.
 
 
 
